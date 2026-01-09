@@ -48,7 +48,18 @@ nav .ul {
   color: #469165;
   font-weight: bold;
 }
-
+.early-access-btn {
+  padding: 8px 12px;
+  background-color: white;
+  border-radius: 20px;
+}
+.thinking {
+  color: white;
+}
+.banner-p {
+  color: white;
+  margin-bottom: 20px;
+}
 #banner .ba-co h1 {
   font-size: 72px;
   font-weight: bold;
@@ -71,17 +82,23 @@ nav .ul {
 }
 .b-b {
   background-color: #469165;
+  margin-right: 10px;
   color: white;
   padding: 12px 16px;
-  border-radius: 5px;
+  border-radius: 4px;
   border: none;
   font-weight: bold;
-  font-size: 13px;
+  font-size: 16px;
 }
 
 .b-r {
-  border: 1px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
   padding: 12px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 16px;
 }
 #s-h-b {
   width: 100%;
@@ -114,6 +131,7 @@ nav .ul {
 #s-l-n .s-n {
   padding-top: 102px;
   padding-bottom: 102px;
+  margin-left: 60px;
 }
 #e-a-c .d-e-a-c {
   text-align: center;
@@ -128,6 +146,9 @@ nav .ul {
   cursor: pointer;
   border: none;
   padding: 8px 10px;
+}
+.solution {
+  color: #469165;
 }
 #footer {
   background-color: #001931;
