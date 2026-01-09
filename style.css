@@ -150,6 +150,7 @@ nav .ul {
   font-size: 16px;
   color: #627382;
 }
+
 #s-l-n {
   width: 100%;
   height: 840px;
@@ -162,8 +163,24 @@ nav .ul {
 #s-l-n .s-n {
   padding-top: 102px;
   padding-bottom: 102px;
-  margin-left: 60px;
 }
+#s-l-n .s-n .solution {
+  color: #469165;
+}
+#s-l-n .s-n .para {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #627382;
+}
+#s-l-n .s-n .list-point {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 16px;
+  color: #001931;
+}
+
 #e-a-c .d-e-a-c {
   text-align: center;
   padding: 2px 120px 120px 120px;
