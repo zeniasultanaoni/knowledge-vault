@@ -10,9 +10,9 @@
   font-weight: bold;
 }
 nav {
-  border: 1px solid black;
+  /* border: 1px solid black; */
   display: flex;
-  width: 1600px;
+  width: 100%;
   height: 92px;
 }
 nav .ul {
@@ -181,10 +181,21 @@ nav .ul {
   color: #001931;
 }
 
+#e-a-c {
+  background-color: #f7f6f2;
+  margin: 0 120px;
+  margin-bottom: 120px;
+}
 #e-a-c .d-e-a-c {
   text-align: center;
-  padding: 2px 120px 120px 120px;
+  padding: 60px 120px;
+  background-color: #f7f6f2;
 }
+#e-a-c .d-e-a-c p {
+  font-size: 16px;
+  color: #627382;
+}
+
 #e-a-c .s-d-b {
   background-color: #469165;
   border-radius: 3px;
@@ -198,6 +209,7 @@ nav .ul {
 .solution {
   color: #469165;
 }
+
 #footer {
   background-color: #001931;
   color: #ffffff;
