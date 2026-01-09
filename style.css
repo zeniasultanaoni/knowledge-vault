@@ -7,7 +7,6 @@
 .font-open-sans {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: bold;
 }
 nav {
   /* border: 1px solid black; */
@@ -43,16 +42,22 @@ nav .ul {
   color: white;
   cursor: pointer;
 }
+.btn:hover {
+  background-color: #46916593;
+}
 #banner .ba-co button {
   background-color: white;
   color: #469165;
   font-weight: bold;
 }
-.early-access-btn {
+.early-access-con {
   padding: 8px 12px;
   background-color: white;
   border-radius: 20px;
+  width: 100;
+  color: #469165;
 }
+
 .thinking {
   color: white;
 }
@@ -90,6 +95,9 @@ nav .ul {
   font-weight: bold;
   font-size: 16px;
 }
+.b-b:hover {
+  background-color: #46916593;
+}
 
 .b-r {
   border: 1px solid white;
@@ -99,6 +107,9 @@ nav .ul {
   border-radius: 4px;
   font-weight: bold;
   font-size: 16px;
+}
+.b-r:hover {
+  background-color: rgba(245, 222, 179, 0.158);
 }
 #s-h-b {
   width: 100%;
@@ -206,6 +217,9 @@ nav .ul {
   border: none;
   padding: 8px 10px;
 }
+#e-a-c .s-d-b:hover {
+  background-color: #46916593;
+}
 .solution {
   color: #469165;
 }
@@ -214,23 +228,28 @@ nav .ul {
   background-color: #001931;
   color: #ffffff;
   width: 100%;
-  height: 348px;
 }
 #footer .footer-container {
   width: 100%;
-  /* display: flex; */
+  padding: 0 120px;
 }
 #footer .footer-i-l {
   display: flex;
-  margin: 0 auto;
+  padding: 50px 0;
   justify-content: space-between;
 }
 .footer-social img {
   padding: 2px;
   width: 20px;
   height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  margin: 5px;
+}
+#footer .footer-container hr {
+  border: 0.5px solid #627382;
 }
 .last-p {
   text-align: center;
-  margin-top: 210px;
+  padding: 30px 0;
 }
