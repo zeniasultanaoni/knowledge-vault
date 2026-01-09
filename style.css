@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+}
+nav {
+  border: 1px solid black;
+  display: flex;
+  width: 1600px;
+  height: 92px;
+}
+nav .ul {
+  list-style-type: none;
+  margin: 0px auto;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.logo {
+  margin: 0;
+  padding: 18px;
+  padding-left: 120px;
+}
+.btn {
+  background-color: #469165;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  margin-right: 120px;
+  /* width: 160px;
+  height: 60px; */
+  padding: 12.5px 16px;
+  border: none;
+  border-radius: 3px;
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+#banner .ba-co button {
+  background-color: white;
+  color: #469165;
+  font-weight: bold;
+}
+
+#banner .ba-co h1 {
+  font-size: 72px;
+  font-weight: bold;
+  /* color: white; */
+}
+#banner .ba-co h2 {
+  font-size: 72px;
+  font-weight: bold;
+  color: #469165;
+}
+
+#banner {
+  background: url(assets/hero-bg.png);
+  width: 100%;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.b-b {
+  background-color: #469165;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 5px;
+  border: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.b-r {
+  border: 1px;
+  padding: 12px 16px;
+}
+#s-h-b {
+  width: 100%;
+  height: 448px;
+}
+#s-h-b .s-h {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  /* padding-left: 120px;
+  padding-right: 120px; */
+  padding: 132px 120px;
+  font-size: 23px;
+}
+#s-h-b .s-b {
+  background-color: #ffffff;
+  gap: 16px;
+  display: flex;
+  border: 1px solid black;
+}
+#s-l-n {
+  width: 100%;
+  height: 840px;
+  padding: 120px;
+}
+#s-l-n .d-l-n {
+  display: flex;
+  gap: 60px;
+}
+#s-l-n .s-n {
+  padding-top: 102px;
+  padding-bottom: 102px;
+}
+#e-a-c .d-e-a-c {
+  text-align: center;
+  padding: 2px 120px 120px 120px;
+}
+#e-a-c .s-d-b {
+  background-color: #469165;
+  border-radius: 3px;
+  font-size: 15px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  border: none;
+  padding: 8px 10px;
+}
+#footer {
+  background-color: #001931;
+  color: #ffffff;
+  width: 100%;
+  height: 348px;
+}
+#footer .footer-container {
+  width: 100%;
+  /* display: flex; */
+}
+#footer .footer-i-l {
+  display: flex;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+.footer-social img {
+  padding: 2px;
+  width: 20px;
+  height: 20px;
+}
+.last-p {
+  text-align: center;
+  margin-top: 210px;
+}
